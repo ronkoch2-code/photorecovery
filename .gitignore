@@ -1,0 +1,39 @@
+# Logs / reports / run artifacts
+logs/
+*.log
+*.csv
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local machine / tool settings (not for publication)
+.claude/
+
+# Unrelated nested project (separate git repo, contains its own secrets)
+src/
+
+# Never commit photos, videos, or Photos libraries
+*.photoslibrary/
+*.heic
+*.heif
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.tif
+*.dng
+*.gif
+*.mov
+*.mp4
+*.aae
+*.xmp
+
+# Local databases / exports
+*.db
+*.sqlite
+*.sqlite3
